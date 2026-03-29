@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jim Stephen - Software Engineer & IT Consultant</title>
+    <!-- Tailwind CSS (CDN for simplicity) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="antialiased">
+
+    <!-- Navbar -->
+    <nav class="bg-black text-white py-4 sticky top-0 z-40 shadow-lg">
+        <div class="container mx-auto px-6 lg:px-12 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold tracking-tight text-white">
+                JIM<span class="text-gold">STEPHEN</span>
+            </a>
+            <div class="hidden md:flex space-x-8 items-center font-medium">
+                <a href="#about" class="hover:text-gold transition-colors">About</a>
+                <a href="#services" class="hover:text-gold transition-colors">Services</a>
+                <a href="#portfolio" class="hover:text-gold transition-colors">Portfolio</a>
+                <a href="#contact" class="hover:text-gold transition-colors">Contact</a>
+                <a href="tel:0746392546" class="btn-success py-2 px-4 rounded-lg flex items-center gap-2">
+                    <i class="fa-solid fa-phone"></i> Call Me
+                </a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-white focus:outline-none">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="bg-dark-gray text-white pt-24 pb-32">
+        <div class="container mx-auto px-6 lg:px-12 flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1 space-y-6">
+                <h2 class="text-gold font-bold uppercase tracking-wider">Hello, I'm</h2>
+                <h1 class="text-5xl md:text-7xl font-extrabold leading-tight">
+                    Jim Stephen
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-300 font-light">
+                    Software Engineer • Developer • IT Consultant
+                </p>
+                <p class="text-gray-400 max-w-lg mt-4 text-lg">
+                    Providing top-tier digital development and seamless IT/e-government services across Kenya. Let's build your next digital experience.
+                </p>
+                <div class="pt-6 flex flex-wrap gap-4">
+                    <a href="#contact" class="btn-cta py-3 px-8 rounded-full text-lg shadow-lg">Work With Me</a>
+                    <a href="#portfolio" class="border-2 border-white text-white hover:border-gold hover:text-gold py-3 px-8 rounded-full text-lg transition-colors bg-transparent">View Projects</a>
+                </div>
+            </div>
+            <div class="flex-1 flex justify-center mt-10 md:mt-0 relative">
+                <!-- Decorative background -->
+                <div class="absolute inset-0 bg-gold rounded-full filter blur-3xl opacity-20 transform scale-150"></div>
+                <img src="https://images.unsplash.com/photo-1549692520-acc6669e2f0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Software Engineering" class="rounded-3xl shadow-2xl relative z-10 w-full max-w-sm object-cover h-[500px] border-4 border-gold border-opacity-30">
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-gray-50">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-extrabold text-black mb-4">My <span class="text-gold">Services</span></h2>
+                <p class="text-gray-600 max-w-2xl mx-auto text-lg">From custom software development to specialized Kenyan e-government assistance, I provide reliable solutions.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Dev Service -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 card-hover">
+                    <div class="w-14 h-14 bg-black rounded-lg flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-code text-gold text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Software Development</h3>
+                    <p class="text-gray-600">Custom web and mobile applications using modern frameworks optimized for performance.</p>
+                </div>
+                <!-- IT Consulting -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 card-hover">
+                    <div class="w-14 h-14 bg-black rounded-lg flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-server text-gold text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">IT Consulting</h3>
+                    <p class="text-gray-600">Digital transformation strategy, infrastructure setup, and technical support for growing businesses.</p>
+                </div>
+                <!-- E-Citizen -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 card-hover">
+                    <div class="w-14 h-14 bg-green-100 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-id-card text-green-700 text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">E-Citizen & NTSA</h3>
+                    <p class="text-gray-600">Assistance with E-Citizen services, Driving licenses, logging into portals, and NTSA processes.</p>
+                </div>
+                <!-- KRA -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 card-hover">
+                    <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-file-invoice text-blue-700 text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">KRA Services</h3>
+                    <p class="text-gray-600">KRA PIN registration, filing returns smoothly, and tax compliance assistance.</p>
+                </div>
+                <!-- Certificates -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 card-hover">
+                    <div class="w-14 h-14 bg-yellow-100 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-passport text-yellow-700 text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">DCI, Passports & Birth Certs</h3>
+                    <p class="text-gray-600">Guidance on applying for Certificates of Good Conduct, passports, and civil registrations.</p>
+                </div>
+                <!-- Business -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all border border-gray-100 card-hover">
+                    <div class="w-14 h-14 bg-purple-100 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-store text-purple-700 text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Business Permits</h3>
+                    <p class="text-gray-600">Quick processing for unified business permits, county licenses, and company registrations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-24 bg-white">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-extrabold text-black mb-4">Featured <span class="text-gold">Projects</span></h2>
+                <p class="text-gray-600 max-w-2xl mx-auto text-lg">A selection of my recent software engineering and development works.</p>
+            </div>
+            
+            <div id="projects-container" class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Projects will be loaded dynamically via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-black text-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-gold rounded-full filter blur-3xl opacity-10 transform scale-150 -translate-x-1/2 -translate-y-1/2"></div>
+        <div class="container mx-auto px-6 lg:px-12 relative z-10">
+            <div class="max-w-4xl mx-auto bg-dark-gray p-10 md:p-14 rounded-3xl shadow-2xl border border-gray-800 flex flex-col md:flex-row gap-12">
+                <div class="flex-1 space-y-6">
+                    <h2 class="text-4xl font-extrabold mb-2">Let's <span class="text-gold">Connect</span></h2>
+                    <p class="text-gray-400 text-lg mb-8">Ready to start a project or need assistance with government digital services? Reach out directly.</p>
+                    
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center text-gold shadow-lg flex-shrink-0">
+                            <i class="fa-solid fa-phone text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-gray-400 font-medium">Direct Phone</h4>
+                            <p class="text-2xl font-bold mt-1">
+                                <a href="tel:0746392546" class="hover:text-gold transition-colors">0746 392 546</a>
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center text-gold shadow-lg flex-shrink-0">
+                            <i class="fa-solid fa-envelope text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-gray-400 font-medium">Email Address</h4>
+                            <p class="text-xl font-bold mt-1">
+                                <a href="mailto:hello@jimstephen.com" class="hover:text-gold transition-colors">hello@jimstephen.com</a>
+                            </p>
+                            <p class="text-sm text-gray-500 mt-1 italic">Preferably call for immediate response</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center text-gold shadow-lg flex-shrink-0">
+                            <i class="fa-solid fa-location-dot text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-gray-400 font-medium">Location</h4>
+                            <p class="text-xl font-bold mt-1">Kenya</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="flex-1 bg-white p-8 rounded-2xl text-black">
+                    <h3 class="text-2xl font-bold mb-6">Send A Message</h3>
+                    <form class="space-y-4" onsubmit="event.preventDefault(); window.showToast('Message feature is coming soon! Please call instead.', 'success');">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Your Name</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold outline-none" placeholder="John Doe">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Phone or Email</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold outline-none" placeholder="07xx xxx xxx">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                            <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold outline-none" placeholder="How can I help you?"></textarea>
+                        </div>
+                        <button type="submit" class="w-full btn-cta py-3 rounded-lg text-lg">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black border-t border-gray-900 py-8 text-center text-gray-400">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+            <p>&copy; <script>document.write(new Date().getFullYear())</script> Jim Stephen. All rights reserved.</p>
+            <div class="mt-4 md:mt-0 flex space-x-4">
+                <a href="admin.html" class="text-sm hover:text-gold transition-colors">Admin Login</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Container -->
+    <div id="toast-container"></div>
+
+    <!-- Firebase Logic -->
+    <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Jim Stephen</title>
+    <!-- Tailwind CSS (CDN for simplicity) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 antialiased font-sans">
+
+    <!-- Login Section -->
+    <div id="admin-login-section" class="min-h-screen flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-md w-full space-y-8 bg-white p-10 rounded-2xl shadow-xl border border-gray-100">
+            <div>
+                <h2 class="text-center text-3xl font-extrabold text-gray-900 uppercase">
+                    Admin <span class="text-gold">Login</span>
+                </h2>
+                <p class="mt-2 text-center text-sm text-gray-600">
+                    Sign in to manage projects
+                </p>
+            </div>
+            <form id="login-form" class="mt-8 space-y-6">
+                <div class="rounded-md shadow-sm -space-y-px">
+                    <div>
+                        <label for="email" class="sr-only">Email address</label>
+                        <input id="email" name="email" type="email" autocomplete="email" required class="appearance-none rounded-none relative block w-full px-3 py-3 border border-gray-300 placeholder-gray-500 text-gray-900 rounded-t-md focus:outline-none focus:ring-gold focus:border-gold focus:z-10 sm:text-sm" placeholder="Email address (e.g. admin@jimstephen.com)">
+                    </div>
+                    <div>
+                        <label for="password" class="sr-only">Password</label>
+                        <input id="password" name="password" type="password" autocomplete="current-password" required class="appearance-none rounded-none relative block w-full px-3 py-3 border border-gray-300 placeholder-gray-500 text-gray-900 rounded-b-md focus:outline-none focus:ring-gold focus:border-gold focus:z-10 sm:text-sm" placeholder="Password">
+                    </div>
+                </div>
+                <div>
+                    <button type="submit" class="group relative w-full flex justify-center py-3 px-4 border border-transparent text-sm font-bold rounded-md text-black bg-gold hover:bg-yellow-500 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gold transition-colors shadow-md">
+                        Sign In
+                    </button>
+                </div>
+                <div class="text-center mt-4">
+                    <a href="index.html" class="text-sm font-medium text-blue-600 hover:text-blue-500">
+                        &larr; Back to Public Site
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Dashboard Section -->
+    <div id="admin-dashboard-section" class="hidden min-h-screen bg-gray-50 flex flex-col">
+        <nav class="bg-black shadow mb-8">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between h-16">
+                    <div class="flex items-center">
+                        <h1 class="text-xl font-bold text-white tracking-widest"><a href="index.html">JIM<span class="text-gold">STEPHEN</span></a> <span class="text-gray-500 font-light text-sm ml-2">/ Dashboard</span></h1>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <a href="index.html" class="text-sm text-white hover:text-gold hidden md:block" target="_blank">View Site</a>
+                        <button id="logout-btn" class="bg-gray-800 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-gray-700 transition-colors">
+                            Logout
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12 flex-grow w-full">
+            <!-- Header & Add Button -->
+            <div class="sm:flex sm:items-center justify-between mb-8 pb-4 border-b border-gray-200">
+                <div>
+                    <h2 class="text-2xl font-bold text-gray-900">Projects Management</h2>
+                    <p class="mt-1 text-sm text-gray-500">Add, edit, or delete projects shown on the public site.</p>
+                </div>
+                <div class="mt-4 sm:mt-0">
+                    <button id="add-project-btn" class="inline-flex items-center justify-center btn-success shadow-sm text-sm font-medium rounded-md text-white px-6 py-3">
+                        <i class="fa-solid fa-plus mr-2"></i> Add New Project
+                    </button>
+                </div>
+            </div>
+
+            <!-- Projects Table -->
+            <div class="flex flex-col">
+                <div class="-my-2 overflow-x-auto sm:-mx-6 lg:-mx-8">
+                    <div class="py-2 align-middle inline-block min-w-full sm:px-6 lg:px-8">
+                        <div class="shadow-sm overflow-hidden border-b border-gray-200 sm:rounded-lg bg-white">
+                            <table class="min-w-full divide-y divide-gray-200">
+                                <thead class="bg-gray-50">
+                                    <tr>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Project Info</th>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Technologies</th>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Link</th>
+                                        <th scope="col" class="relative px-6 py-3"><span class="sr-only">Actions</span></th>
+                                    </tr>
+                                </thead>
+                                <tbody id="admin-projects-list" class="bg-white divide-y divide-gray-200">
+                                    <!-- Populated via JS -->
+                                    <tr><td colspan="4" class="px-6 py-8 text-center text-gray-500">Loading loading projects...</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modal for Add/Edit Project -->
+    <div id="project-modal" class="hidden fixed inset-0 z-50 overflow-y-auto bg-gray-900 bg-opacity-75 flex items-center justify-center p-4">
+        <div class="bg-white rounded-xl shadow-2xl max-w-2xl w-full p-6 sm:p-8 transform transition-all relative">
+            <button id="close-modal" class="absolute top-4 right-4 text-gray-400 hover:text-gray-800 text-2xl focus:outline-none">&times;</button>
+            <h3 id="modal-title" class="text-2xl font-bold text-gray-900 mb-6">Add New Project</h3>
+            
+            <form id="project-form" class="space-y-5">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">Project Title</label>
+                    <input type="text" id="title" required class="w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-gold focus:border-gold">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">Image URL</label>
+                    <input type="url" id="imageUrl" required placeholder="https://example.com/image.jpg" class="w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-gold focus:border-gold">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">Technologies (comma separated)</label>
+                    <input type="text" id="technologies" required placeholder="HTML, Tailwind CSS, JavaScript" class="w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-gold focus:border-gold">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">Live Demo / Repo Link</label>
+                    <input type="url" id="link" required placeholder="https://myproject.com" class="w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-gold focus:border-gold">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">Description</label>
+                    <textarea id="description" rows="4" required class="w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-gold focus:border-gold"></textarea>
+                </div>
+                <div class="flex justify-end pt-4 border-t border-gray-100">
+                    <button type="button" onclick="document.getElementById('close-modal').click()" class="bg-white py-2 px-4 border border-gray-300 rounded-md shadow-sm text-sm font-medium text-gray-700 hover:bg-gray-50 mr-3">Cancel</button>
+                    <button type="submit" class="btn-success py-2 px-6 rounded-md shadow-sm text-sm font-medium text-white">Save Project</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div id="toast-container"></div>
+
+    <!-- Firebase Logic -->
+    <script type="module" src="app.js"></script>
+</body>
+</html>
